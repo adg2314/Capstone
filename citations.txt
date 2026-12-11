@@ -1,0 +1,113 @@
+=== CITATIONS ===
+Keep this file in your capstone folder. Add to it as you go.
+If you borrowed it, cite it. If AI made it, cite it. Not sure? Cite it.
+
+AI-ASSISTED CODE
+----------------
+Tool:
+Prompt:
+Used in:
+Changes:
+
+None mostly edited my own and followed patch's step by step homepage.
+AI-GENERATED MEDIA
+------------------
+File: feature-song.png
+Tool: ChatGPT (OpenAI)
+Prompt: Please create me a thumbnail for my video. For context, this video is 1 min long show casing my portfolio work that I have done thus far in my class.
+Use that screenshot above to get an idea of my intro and the video.
+Created: Created for this capstone project November, 2026
+
+AI-GENERATED MEDIA
+------------------
+File: feature-design.png
+Tool: ChatGPT (OpenAI)
+Prompt: Do not change anything on this poster but make it landscape so i can put it on my website
+Created: This was my original poster image created for my midterm back in October, 2026.
+
+
+AI-GENERATED MEDIA
+------------------
+File: hero-1.png
+Tool: ChatGPT (OpenAI)
+Prompt: Create a realistic tuxedo cat that is mostly white, with a black fur
+pattern over its left eye that looks like an eyepatch. Show the cat
+sitting on a windowsill during sunset with soft golden light, a cozy
+indoor setting, and a calm mood. No text or logos.
+Created: This was created back in September, 2026 when we were practicing writing prompts to create AI images.
+
+AI-GENERATED MEDIA
+------------------
+File: hero-2.png
+Tool: ChatGPT (OpenAI)
+Prompt: create a data center room image
+Created: Created for this capstone project November, 2026
+
+AI-GENERATED MEDIA
+------------------
+File: about-hero.png
+Tool: ChatGPT (OpenAI)
+Prompt: Create me a background image for the top of my page like a banner. 
+Make it outdoorsy with mountains and a lake in the background
+Created: Created for this capstone project November, 2026
+
+AI-GENERATED MEDIA
+------------------
+File: projects-hero.png
+Tool: ChatGPT (OpenAI)
+Prompt: Create a wide website banner showing a creative workspace in lavender, peach and cream. 
+Arrange a cat photo, wellness illustrations, layered paper, a notebook, pencils, and a drawing tablet along the edges. 
+Keep the center dark plum and open for a heading. Use soft lighting, realistic textures, and no text. 
+Created: Created for this capstone project November, 2026
+
+AI-GENERATED MEDIA
+------------------
+File: feature-design.png
+Tool: ChatGPT (OpenAI)
+Prompt: Design me a photo based on the screenshot and what the prompt says
+The image currently there needs to be removed and has no correlation with the prompt at all. Use the same colors as
+my current .css theme beige and green. 
+Created: Created for this capstone project November, 2026
+
+AI-GENERATED MEDIA
+------------------
+File: about-me.png
+Tool: ChatGPT (OpenAI)
+Prompt: Design me a photo of a server being fixed inside a data hall.
+Created: Created for this capstone project November, 2026
+
+AI-GENERATED MEDIA
+------------------
+File: gallery-4.png
+Tool: ChatGPT (OpenAI)
+Prompt: Create an image based on the mountain ranges of Bolivia. Make the photo portrait mode.
+Created: Created for this capstone project November, 2026
+
+AI-GENERATED MEDIA
+------------------
+File: contact-hero.jpg
+Tool: ChatGPT (OpenAI)
+Prompt: Design me a contact banner image that for my website. Include a more nature background with my colors to match my CSS.
+Created: Created for this capstone project December, 2026
+
+
+
+
+MEDIA SOURCES
+-------------
+What it is:
+  File: hero-3.webp
+  Source: Lauren Lumpkin, “Northern Virginia Community College closes campuses after bomb threat,” The Washington Post, March 29, 2022.
+  URL: https://www.washingtonpost.com/education/2022/03/29/nova-bomb-threats-close-campuses/
+  License: Copyrighted by The Washington Post. All rights reserved.
+
+Font
+  Name:
+  Source:   Google Fonts
+  URL:
+  License:  SIL Open Font License
+
+Icon set
+  Source:   Phosphor Icons
+  URL:      https://phosphoricons.com
+  License:  MIT
